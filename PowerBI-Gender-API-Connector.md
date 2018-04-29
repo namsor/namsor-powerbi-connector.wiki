@@ -24,9 +24,6 @@ First, we create a simple **Query** using **Get Data > Online Services > Gender 
 **Check Gender Result** : check your query result (gender inferrence is not 100% accurate, only very accurate in many cases)
 [[https://github.com/namsor/namsor-powerbi-connector/blob/master/img/5_Check_NamSorGender_API_Result.png|alt=Check gender result]]
 
-**Check Gender Result** : check your query result (gender inferrence is not 100% accurate, only very accurate in many cases)
-[[https://github.com/namsor/namsor-powerbi-connector/blob/master/img/5_Check_NamSorGender_API_Result.png|alt=Check gender result]]
-
 **Query (right click) > Create Function** : create a gender **Function** from the qender **Query**. 
 [[https://github.com/namsor/namsor-powerbi-connector/blob/master/img/6_CreateFunctionFromQuery.png|alt=Create Function]]
 
