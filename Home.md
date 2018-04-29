@@ -28,16 +28,23 @@ First, we create a simple **Query** using **Get Data > Online Services > Gender 
 [[https://github.com/namsor/namsor-powerbi-connector/blob/master/img/5_Check_NamSorGender_API_Result.png|alt=Check gender result]]
 
 **Query (right click) > Create Function** : create a gender **Function** from the qender **Query**. 
-[[https://github.com/namsor/namsor-powerbi-connector/blob/master/img/6_CreateFunctionFromQuery.png|alt=Check gender result]]
+[[https://github.com/namsor/namsor-powerbi-connector/blob/master/img/6_CreateFunctionFromQuery.png|alt=Create Function]]
 
 **Function (right click) > Edit Function** : edit the gender **Function** so it takes two text parameters, the firstName and lastName. You can default the geographic country (ISO2 code) to your data context (ex. United States = us), or create a third parameter which will take the geographic context from your data.
-[[https://github.com/namsor/namsor-powerbi-connector/blob/master/img/7_EditFunctionParameters.png|alt=Check gender result]]
+[[https://github.com/namsor/namsor-powerbi-connector/blob/master/img/7_EditFunctionParameters.png|alt=Edit Function]]
 
-**Function (right click) > Edit Function** : edit the gender **Function** so it takes two text parameters, the firstName and lastName. You can default the geographic country (ISO2 code) to your data context (ex. United States = us), or create a third parameter which will take the geographic context from your data.
-[[https://github.com/namsor/namsor-powerbi-connector/blob/master/img/7_EditFunctionParameters.png|alt=Check gender result]]
+**Invoke Function** : invoke the gender **Function** with some parameters, ex. John Smith. If that works, then you're almost ready to append gender to your data file.
+[[https://github.com/namsor/namsor-powerbi-connector/blob/master/img/8_TestGenderFunction.png|alt=Test Function]]
 
 
+**Add Column > Invoque Custom Function** : invoke the gender **Function** to add a column to your table, selecting which columns contain the first and last names
+[[https://github.com/namsor/namsor-powerbi-connector/blob/master/img/9_AddColumnFromFunction.png|alt=Invoque Custom Function]]
 
+**View Results** : the added column should contain the inferred gender. You can now use this data in your report and dashboards.
+[[https://github.com/namsor/namsor-powerbi-connector/blob/master/img/10_CheckColumnResults.png|alt=View Gender Results]]
+
+**Example** : this is an example of dashboard.
+[[https://github.com/namsor/namsor-powerbi-connector/blob/master/img/2017_GenderGap_in_MandA_v1.png|alt=Gender Gap in M&A]]
 
 
 
