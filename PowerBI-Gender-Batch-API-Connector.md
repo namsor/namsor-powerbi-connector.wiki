@@ -1,4 +1,4 @@
-Names can be genderized either one-by-one, or by pages of a few hundred names. 
+Names can be genderized either one-by-one, or by pages of a few hundred names. NOTE: on 9th June 2019, we've updated the connector to use NamSor API v2. From that version onward, your source table should have a column with a unique identifier. If you don't have one, PowerBI can create a unique ID for you from "Add Column > Index Column".
 
 ## Using Gender Batch API (calling the API by pages of a few hundred names)
 First, we process our entire table with NamSor Gender Batch API connector, which returns a new table with the original names and gender information. Then, we create a new column in both tables that contain the concatenated names : it will be used to link the original table (without gender information) to the gender table.
